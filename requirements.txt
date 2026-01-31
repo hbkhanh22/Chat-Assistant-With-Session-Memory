@@ -1,0 +1,8 @@
+pydantic>=1.10
+tiktoken>=0.4.0
+openai>=0.27.0
+langchain>=0.0.300
+
+# Note: this project imports `langchain_openai` and `langchain_core` wrappers.
+# If your environment uses different package names for LangChain integrations,
+# install the appropriate packages or adapt the imports in the code.

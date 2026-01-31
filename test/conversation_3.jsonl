@@ -1,0 +1,10 @@
+{"role": "user", "content": "I want to improve my system."}
+{"role": "assistant", "content": "What kind of system are you referring to?"}
+{"role": "user", "content": "The one we discussed earlier."}
+{"role": "assistant", "content": "Are you talking about the memory management component or the query understanding pipeline?"}
+{"role": "user", "content": "Both, but mostly the second part."}
+{"role": "assistant", "content": "Do you mean ambiguity handling, context augmentation, or clarification strategies?"}
+{"role": "user", "content": "Yes."}
+{"role": "assistant", "content": "Could you be more specific?"}
+{"role": "user", "content": "Make it better."}
+{"role": "assistant", "content": "Let me understand what you want to improve."}

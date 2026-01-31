@@ -1,0 +1,10 @@
+{"role": "user", "content": "Hi, I am working on an AI system that needs to manage long conversations efficiently."}
+{"role": "assistant", "content": "That sounds interesting. Are you focusing on memory optimization, response quality, or both?"}
+{"role": "user", "content": "Both actually. I want the system to remember important things without exceeding token limits."}
+{"role": "assistant", "content": "In that case, you may want to design a memory hierarchy that includes short-term context, summarized long-term memory, and structured metadata for retrieval."}
+{"role": "user", "content": "Here is the problem in more detail. The system receives a continuous stream of user messages, and over time the conversation grows very large. If we keep appending all messages into the prompt, the token count will explode, which is not feasible for real-time systems. Therefore, I want to implement an automatic summarization mechanism that triggers when the context exceeds a certain token threshold, stores the summary into a structured session memory object, and then trims the active conversation context accordingly. The summary should preserve user intent, preferences, constraints, and any unresolved questions."}
+{"role": "assistant", "content": "That makes sense. You can monitor token usage, trigger summarization when a threshold is exceeded, and replace older messages with a concise session summary."}
+{"role": "user", "content": "Exactly. But I am not sure how to decide what information should go into the summary and how to validate that the summary is still useful for future queries."}
+{"role": "assistant", "content": "You could define a schema for session memory and enforce validation rules to ensure critical fields are always populated."}
+{"role": "user", "content": "Can you improve it?"}
+{"role": "assistant", "content": "Before improving it, we need to clarify what aspect you want to improve."}

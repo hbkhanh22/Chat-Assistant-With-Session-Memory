@@ -1,0 +1,10 @@
+{"role": "user", "content": "I am designing a conversational AI system for enterprise use cases."}
+{"role": "assistant", "content": "Enterprise systems usually require reliability, auditability, and consistent behavior across long conversations."}
+{"role": "user", "content": "Yes, especially for customer support and internal knowledge assistants."}
+{"role": "assistant", "content": "In those scenarios, conversation memory management becomes a critical component."}
+{"role": "user", "content": "The main challenge I am facing is how to retain important user intents, preferences, and unresolved issues while still keeping the active prompt within a strict token budget. Over time, conversations can easily grow to thousands of tokens, which forces the system to either drop context or summarize it. However, naive summarization may lose critical details that affect future responses, such as constraints, preferences, or follow-up questions. Therefore, the summarization strategy must be carefully designed to balance compactness and information preservation."}
+{"role": "assistant", "content": "That is a common challenge. Many systems rely on structured memory schemas to preserve essential information."}
+{"role": "user", "content": "I am thinking about using a structured session memory with explicit fields for user profile, topics discussed, and open questions."}
+{"role": "assistant", "content": "That approach aligns well with best practices in long-context conversational systems."}
+{"role": "user", "content": "How should I validate the quality of the session summary?"}
+{"role": "assistant", "content": "You can evaluate whether the summary supports accurate answers to future queries."}
